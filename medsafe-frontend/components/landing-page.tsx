@@ -44,12 +44,20 @@ export function LandingPage() {
         <p className="text-xl text-gray-600 dark:text-gray-300 mb-8 max-w-2xl mx-auto">
           Stay safe with intelligent predictions on drug-food interactions. Get instant insights backed by advanced machine learning.
         </p>
-        <Link href="/sign-up">
-          <Button size="lg" className="gap-2">
-            Start Checking Now
-            <ArrowRight className="w-5 h-5" />
-          </Button>
-        </Link>
+        <div className="flex flex-wrap justify-center gap-4">
+          <Link href="/sign-up">
+            <Button size="lg" className="gap-2">
+              Start Checking Now
+              <ArrowRight className="w-5 h-5" />
+            </Button>
+          </Link>
+          <Link href="/dashboard">
+            <Button size="lg" variant="outline" className="gap-2">
+              Continue as Guest (Demo)
+              <ArrowRight className="w-5 h-5" />
+            </Button>
+          </Link>
+        </div>
       </section>
 
       {/* Features Section */}

@@ -1,4 +1,5 @@
-import { auth, redirect } from '@clerk/nextjs';
+import { auth } from '@clerk/nextjs';
+import { redirect } from 'next/navigation';
 import { LandingPage } from '@/components/landing-page';
 
 export default function Home() {
