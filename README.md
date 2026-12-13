@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/medsafe-banner.png" alt="MedSafe AI — Drug–Food Interaction Prototype. Experimental prototype, not for medical use." width="100%">
+
 #  MedSafe AI — Drug–Food Interaction Prototype
 
 **A full-stack research prototype for exploring potential drug–food interactions with molecular and biomedical-text features.**
